@@ -9,7 +9,7 @@
   "dependencies": {
     "@aspnet/signalr": "^1.0.0-rc1-update1",
     "abp-web-resources": "^3.5.0",
-    "axios": "^0.18.0",
+    "axios": "^0.30.2",
     "famfamfam-flags": "^1.0.0",
     "iview": "^2.13.1",
     "js-cookie": "^2.2.0",
